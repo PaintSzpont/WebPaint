@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Theme } from "@radix-ui/themes";
 import "@radix-ui/themes/styles.css";
-import "./globals.css";
+import "../globals.css";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
+import { routing } from "../../i18n/routing";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,8 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Paint Szpont | Kreatywne rysowanie online",
-  description: "Twórz, rysuj i dziel się swoimi dziełami. Wszechstronne narzędzie do rysowania online.",
+  title: "Paint Szpont",
+  description:
+    "Twórz, rysuj i dziel się swoimi dziełami. Wszechstronne narzędzie do rysowania online.",
   authors: [
     {
       name: "Nort1346",
@@ -26,31 +30,39 @@ export const metadata: Metadata = {
     },
     {
       name: "Monnnkey",
-    }, 
+    },
     {
       name: "JanMatysik19",
     },
     {
       name: "szpeek",
-    }
-  ]
+    },
+  ],
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
+type Props = {
   children: React.ReactNode;
-}>) {
+  params: Promise<{ locale: string }>;
+};
+
+export default async function RootLayout({ children, params }: Props) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+
   return (
     <html
-      lang="pl"
+      lang={locale}
       className={`${geistSans.variable} ${geistMono.variable}`}
       suppressHydrationWarning
     >
       <body className="min-h-screen antialiased">
-        <Theme scaling="100%" radius="medium" accentColor="violet">
-          {children}
-        </Theme>
+        <NextIntlClientProvider>
+          <Theme scaling="100%" radius="medium" accentColor="violet">
+            {children}
+          </Theme>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

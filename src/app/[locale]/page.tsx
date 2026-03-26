@@ -6,9 +6,12 @@ import {
   FeaturesSection,
   CanvasPreview,
   CTASection,
-} from "@/components";
+} from "@/src/components";
+import { useTranslations } from "next-intl";
 
 export default function HomePage() {
+  const t = useTranslations("HomePage");
+
   return (
     <Box className="min-h-screen">
       <Header />

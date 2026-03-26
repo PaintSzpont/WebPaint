@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Paint Szpont
 
-## Getting Started
+Online paint z kolaboracją w czasie rzeczywistym
 
-First, run the development server:
+## Technologie
+
+- **Framework**: Next.js 16.2.0 (App Router)
+- **Język**: TypeScript
+- **Frontend**: React 19.2.4
+- **Stylowanie**: Tailwind CSS v4 + Radix UI Themes
+- **Ikony**: Lucide React
+- **Internacjonalizacja**: next-intl
+
+## Wymagania
+
+- Node.js 20.x lub nowszy
+- pnpm 8.x lub nowszy
+
+## Instalacja pnpm
+
+Jeśli nie masz zainstalowanego pnpm, możesz zainstalować go za pomocą:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install -g pnpm
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Lub używając Corepack (wbudowany w Node.js 20+):
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+corepack enable
+corepack prepare pnpm@latest --activate
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Instalacja projektu
 
-## Learn More
+1. Sklonuj repozytorium:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+git clone <adres-repozytorium>
+cd paint-szpont
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. Zainstaluj zależności:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+pnpm install
+```
 
-## Deploy on Vercel
+## Uruchomienie
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Tryb deweloperski
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pnpm dev
+```
+
+Strona będzie dostępna pod adresem [http://localhost:3000](http://localhost:3000).
+
+### Build produkcyjny
+
+1. Zbuduj projekt:
+
+```bash
+pnpm build
+```
+
+2. Uruchom serwer produkcyjny:
+
+```bash
+pnpm start
+```
+
+Strona będzie dostępna pod adresem [http://localhost:3000](http://localhost:3000).
+
+## Struktura projektu
+
+```
+paint-szpont/
+├── src/
+│   ├── app/                    # App Router Next.js
+│   │   ├── [locale]/          # Lokalizacja (en, pl)
+│   │   │   ├── layout.tsx     # Layout z i18n
+│   │   │   └── page.tsx       # Strona główna
+│   │   ├── globals.css        # Globalne style
+│   │   └── favicon.ico        # Ikona strony
+│   ├── components/            # Komponenty React
+│   │   ├── header.tsx
+│   │   ├── footer.tsx
+│   │   ├── hero-section.tsx
+│   │   ├── features-section.tsx
+│   │   ├── feature-card.tsx
+│   │   ├── canvas-preview.tsx
+│   │   ├── cta-section.tsx
+│   │   └── index.ts
+│   ├── i18n/                  # Konfiguracja i18n
+│   │   ├── request.ts
+│   │   ├── routing.ts
+│   │   └── navigation.ts
+│   └── proxy.ts
+├── messages/                   # Tłumaczenia
+│   ├── en.json
+│   └── pl.json
+├── public/                    # Statyczne zasoby
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+├── tailwind.config.ts
+├── postcss.config.mjs
+├── eslint.config.mjs
+└── pnpm-workspace.yaml
+```
+
+## Dostępne skrypty
+
+| Komenda      | Opis                          |
+| ------------ | ----------------------------- |
+| `pnpm dev`   | Uruchamia serwer deweloperski |
+| `pnpm build` | Buduje wersję produkcyjną     |
+| `pnpm start` | Uruchamia serwer produkcyjny  |
+| `pnpm lint`  | Sprawdza kod za pomocą ESLint |
+
+## Licencja
+
+Ten projekt jest udostępniony na licencji [The Unlicense](https://unlicense.org). Klient posiada pełne prawa do projektu i może go dowolnie wykorzystywać, modyfikować i rozpowszechniać.

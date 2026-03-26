@@ -9,7 +9,11 @@ interface FeatureCardProps {
   icon: LucideIcon;
 }
 
-export function FeatureCard({ title, description, icon: Icon }: FeatureCardProps) {
+export function FeatureCard({
+  title,
+  description,
+  icon: Icon,
+}: FeatureCardProps) {
   return (
     <Card size="2" className="hover:shadow-lg transition-shadow duration-300">
       <Flex direction="column" gap="4" p="2">

@@ -1,0 +1,53 @@
+{
+  "Navigation": {
+    "brandName": "Paint Szpont",
+    "features": "Funkcje",
+    "documentation": "Dokumentacja",
+    "login": "Zaloguj się"
+  },
+  "Hero": {
+    "badge": "Nowa wersja już dostępna",
+    "title": "Twórz piękne dzieła sztuki online",
+    "description": "Wszechstronne narzędzie do rysowania i malowania. Bez instalacji, bez ograniczeń. Zacznij tworzyć już teraz.",
+    "ctaPrimary": "Rozpocznij malowanie",
+    "ctaSecondary": "Zobacz demo",
+    "canvasPlaceholder": "Twój canvas czeka",
+    "brushActive": "Pędzel aktywny",
+    "saved": "Zapisano automatycznie"
+  },
+  "Features": {
+    "badge": "Funkcje",
+    "title": "Wszystko czego potrzebujesz",
+    "description": "Profesjonalne narzędzia do rysowania zintegrowane w jednej aplikacji",
+    "card1Title": "Pędzle i narzędzia",
+    "card1Description": "Różnorodne pędzle, gumka, kształty geometryczne i tekst. Dopasuj grubość i krycie.",
+    "card2Title": "Warstwy",
+    "card2Description": "Organizuj swoje dzieło z wieloma warstwami. Ukrywaj, blokuj i zmieniaj kolejność.",
+    "card3Title": "Paleta kolorów",
+    "card3Description": "Pełna kontrola nad kolorami. HEX, RGB, HSL oraz gotowe palety kolorów.",
+    "card4Title": "Eksport",
+    "card4Description": "Pobieraj swoje prace jako PNG, SVG lub zapisuj projekt do późniejszej edycji.",
+    "card5Title": "Historia zmian",
+    "card5Description": "Cofaj i przywracaj zmiany bez limitu. Zawsze wrócisz do poprzedniej wersji.",
+    "card6Title": "Współpraca",
+    "card6Description": "Zapraszaj znajomych do wspólnego rysowania na tablicy w czasie rzeczywistym."
+  },
+  "CanvasPreview": {
+    "title": "Intuicyjny interfejs",
+    "description": "Zaprojektowany z myślą o kreatywności. Przeciągnij, upuść, maluj - wszystko działa dokładnie tak jak tego oczekujesz. Nie musisz się uczyć skomplikowanych skrótów.",
+    "feature1": "Drag & drop warstw",
+    "feature2": "Skróty klawiszowe",
+    "feature3": "Responsywny design",
+    "feature4": "Dark mode"
+  },
+  "CTA": {
+    "title": "Gotowy zacząć tworzyć?",
+    "description": "Dołącz do tysięcy artystów i projektantów używających Paint Szpont każdego dnia",
+    "ctaPrimary": "Rozpocznij za darmo",
+    "ctaSecondary": "Dowiedz się więcej"
+  },
+  "Footer": {
+    "brandName": "Paint Szpont",
+    "copyright": "© 2026 Paint Szpont. Wszystkie prawa zastrzeżone."
+  }
+}

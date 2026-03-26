@@ -1,0 +1,53 @@
+{
+  "Navigation": {
+    "brandName": "Paint Szpont",
+    "features": "Features",
+    "documentation": "Documentation",
+    "login": "Log in"
+  },
+  "Hero": {
+    "badge": "New version available",
+    "title": "Create beautiful art online",
+    "description": "Versatile drawing and painting tool. No installation, no limits. Start creating now.",
+    "ctaPrimary": "Start painting",
+    "ctaSecondary": "See demo",
+    "canvasPlaceholder": "Your canvas awaits",
+    "brushActive": "Brush active",
+    "saved": "Auto-saved"
+  },
+  "Features": {
+    "badge": "Features",
+    "title": "Everything you need",
+    "description": "Professional drawing tools integrated into one application",
+    "card1Title": "Brushes & Tools",
+    "card1Description": "Various brushes, eraser, geometric shapes and text. Adjust thickness and opacity.",
+    "card2Title": "Layers",
+    "card2Description": "Organize your work with multiple layers. Hide, lock and reorder.",
+    "card3Title": "Color Palette",
+    "card3Description": "Full control over colors. HEX, RGB, HSL and ready-made color palettes.",
+    "card4Title": "Export",
+    "card4Description": "Download your work as PNG, SVG or save the project for later editing.",
+    "card5Title": "History",
+    "card5Description": "Undo and redo changes without limits. Always return to the previous version.",
+    "card6Title": "Collaboration",
+    "card6Description": "Invite friends to draw together on a board in real-time."
+  },
+  "CanvasPreview": {
+    "title": "Intuitive interface",
+    "description": "Designed for creativity. Drag, drop, paint - everything works exactly as you expect. No need to learn complex shortcuts.",
+    "feature1": "Drag & drop layers",
+    "feature2": "Keyboard shortcuts",
+    "feature3": "Responsive design",
+    "feature4": "Dark mode"
+  },
+  "CTA": {
+    "title": "Ready to start creating?",
+    "description": "Join thousands of artists and designers using Paint Szpont every day",
+    "ctaPrimary": "Start for free",
+    "ctaSecondary": "Learn more"
+  },
+  "Footer": {
+    "brandName": "Paint Szpont",
+    "copyright": "© 2026 Paint Szpont. All rights reserved."
+  }
+}
